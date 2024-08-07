@@ -1,1 +1,7 @@
-Welcome to the miniRT wiki!
+![image](https://github.com/user-attachments/assets/5ef12945-8c8b-43de-b235-dc8ee31b6666) <---- GOAL
+https://github.com/gmzorz/MiniRT
+
+1. Parsing of the file (Build a structure of objects and everything)
+2. Shooting first rays to find intersections with objects
+3. Shoot rays from this intersections to the light source to detect shadows
+4. 
