@@ -107,5 +107,3 @@ _You are allowed to use other functions and add features to your scene descripti
 * multi-threading
 * Keyboard interactivity (translation/rotation) with the camera
 * Keyboard interactivity (translation/rotation) with shapes
-
-[miniRT.pdf](https://github.com/user-attachments/files/16545279/miniRT.pdf)
