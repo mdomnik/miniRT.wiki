@@ -24,6 +24,8 @@
 [Raytracing in one weekend (video format)](https://www.youtube.com/watch?v=kHNewYRvgSk)
 
 [Raytracing in one weekend lecture](https://www.nvidia.com/en-us/on-demand/session/gtcspring21-s32661/)
+
+[Vectors](https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
 ## Misc.
 
 [miniRT Subject](https://github.com/user-attachments/files/16545279/miniRT.pdf)
