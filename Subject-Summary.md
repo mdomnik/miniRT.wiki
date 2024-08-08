@@ -34,6 +34,7 @@
     * Each type of element can be set in any order in the file.
     * Elements which are defined by a capital letter can only be declared once in the scene.
     * Each element first's information is the type identifier (composed by one or two character(s)), followed by all specific information for each object in a strict order such as:
+##OBJECTS
         * **Ambient lighting:**
         `A 0.2 255,255,255`
             * identifier: **A**
