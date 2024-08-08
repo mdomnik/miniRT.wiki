@@ -104,3 +104,4 @@ _You are allowed to use other functions and add features to your scene descripti
 * Skybox
 * sun illumination
 * multi-threading
+[miniRT.pdf](https://github.com/user-attachments/files/16545279/miniRT.pdf)
