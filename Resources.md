@@ -25,6 +25,9 @@
 
 [Raytracing in one weekend lecture](https://www.nvidia.com/en-us/on-demand/session/gtcspring21-s32661/)
 ## Misc.
+
+[miniRT Subject](https://github.com/user-attachments/files/16545279/miniRT.pdf)
+
 [website dedicated to computer graphic atricles](https://www.scratchapixel.com/)
 
 [Medium on miniRT](https://m4nnb3ll.medium.com/minirt-mini-ray-tracer-a-42-the-network-graphical-project-d909bef10025)
