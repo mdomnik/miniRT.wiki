@@ -35,3 +35,7 @@
 [website dedicated to computer graphic atricles](https://www.scratchapixel.com/)
 
 [Medium on miniRT](https://m4nnb3ll.medium.com/minirt-mini-ray-tracer-a-42-the-network-graphical-project-d909bef10025)
+
+## Tools
+
+[Equation thingie](https://editor.codecogs.com/) [(more)](https://stackoverflow.com/questions/11256433/how-to-show-math-equations-in-general-githubs-markdownnot-githubs-blog)
