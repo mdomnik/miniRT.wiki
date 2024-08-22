@@ -1,6 +1,8 @@
 ## Github repositories
 [gmzorz's MiniRT](https://github.com/gmzorz/MiniRT) - Skyboxes, `.obj` triangle meshes, BRDF
 
+[tdameros' MiniRT](https://github.com/tdameros/42-miniRT)
+
 
 ## Books
 [Raytracing in one weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html)
