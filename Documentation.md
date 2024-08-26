@@ -9,8 +9,8 @@ Flag parsing is done in a highly modular way. A Flag is created in the header by
 well as their data type (e.g. --save, -s, "STRING"). A data type can also have an '*', which signifies an optional argument.
 A data type can be either "NULL"(takes no arguments), "STRING", "FLOAT", "VECTOR" (all with optional argument setting).
 
-## FLAG_FORMATTING.c
 ***
+## FLAG_FORMATTING.C
 
 ### Option Preferences Function
 
@@ -150,3 +150,4 @@ int opt_binary_assignment(int value, t_options *options)
     return (0);
 }
 ```
+***
