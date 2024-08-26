@@ -12,34 +12,20 @@ A data type can be either "NULL"(takes no arguments), "STRING", "FLOAT", "VECTOR
 
 ***
 
-## Option Preferences Function
+### Option Preferences Function
 
 This function begins the process of checking the flag format as well as their arguments. The function checks the full and short options flags and updates the options structure accordingly.
 
-### Parameters
+**Parameters**
 
 - `argv`: The command line arguments.
 - `options`: The options structure to be updated.
 
-### Return Value
+**Return Value**
 
 - Returns `0` if the file format is successfully checked and updated, `-1` otherwise.
 
-### Code
-
 ```c
-/**
- * @brief Option preferences function.
- *
- * This function begins the process of checking the flag format
- * as well as their arguments. The function checks the full and short
- * options flags and updates the options structure accordingly.
- *
- * @param argv The command line arguments.
- * @param options The options structure to be updated.
- * @return 0 if the file format is successfully checked and updated,
- * -1 otherwise.
- */
 int	option_preferences(char **argv, t_options *options)
 {
 	if (check_file_format(argv, options, ft_strdup(OPTS_FULL), 0) == -1)
