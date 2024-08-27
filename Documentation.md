@@ -183,7 +183,6 @@ int value_containers(int value, t_options *options, char *str, char *flag)
     flag_join = gc_malloc(sizeof(char *) * 4);
     flag_join[0] = ft_strdup(flag);
     flag_join[1] = ft_strdup(f_types[value]);
-    printf("flag_join[1]: %s\n", flag_join[1]);
     if (str)
         flag_join[2] = ft_strdup(str);
     else
