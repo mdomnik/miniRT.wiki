@@ -480,29 +480,36 @@ int handle_vector_value(t_value *new_value_node, char *data)
     return (0);
 }
 ```
-/**
- * @brief sets the values of a vector in a given value node.
- * 
- * This function serves as a helper function to handle_vector_value.
- * It is responsible for setting the values of a vector in a given value node.
- *
- * @param new_value_node The value node to set the vector values in.
- * @param vector The vector values to set.
- */
-void	set_vector_values(t_value *new_value_node, char **vector)
+***
+
+### Set Vector Values Function
+
+This function sets the values of a vector (x, y, z) in a given value node. It is used as a helper function for `handle_vector_value` to assign vector components to the appropriate fields in a `t_value` node.
+
+**Parameters**
+
+- `new_value_node`: The value node to set the vector values in.
+- `vector`: The vector values to set. If `NULL`, the vector components are set to 0.
+
+**Return Value**
+
+- This function does not return a value.
+
+```c
+void set_vector_values(t_value *new_value_node, char **vector)
 {
-	if (vector == NULL)
-	{
-		new_value_node->value.vector.x = 0;
-		new_value_node->value.vector.y = 0;
-		new_value_node->value.vector.z = 0;
-	}
-	else
-	{
-		new_value_node->value.vector.x = ft_atob(vector[0]);
-		new_value_node->value.vector.y = ft_atob(vector[1]);
-		new_value_node->value.vector.z = ft_atob(vector[2]);
-	}
+    if (vector == NULL)
+    {
+        new_value_node->value.vector.x = 0;
+        new_value_node->value.vector.y = 0;
+        new_value_node->value.vector.z = 0;
+    }
+    else
+    {
+        new_value_node->value.vector.x = ft_atob(vector[0]);
+        new_value_node->value.vector.y = ft_atob(vector[1]);
+        new_value_node->value.vector.z = ft_atob(vector[2]);
+    }
 }
 ```
 ***
