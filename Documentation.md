@@ -651,16 +651,18 @@ This function checks if the given string has a valid format for a flag. It also 
 - Returns `NULL` if the string is not a valid option.
 
 ```c
-char *check_if_option(char *str)
+char	*check_if_option(char *str)
 {
-    char *ret;
+	char	*ret;
 
-    if (!str)
-        return (NULL);
-    if ((is_number(str) == 1) && str[0] == '-')
-        return (NULL);
-    ret = ft_strdup(str);
-    return (ret);
+	if (!str)
+		return (NULL);
+	if (check_scene_file(str) == 0)
+		return (NULL);
+	if ((is_number(str) == 1) && str[0] == '-')
+		return (NULL);
+	ret = ft_strdup(str);
+	return (ret);
 }
 ```
 ***
